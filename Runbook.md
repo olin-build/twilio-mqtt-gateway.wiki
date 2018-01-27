@@ -1,0 +1,3 @@
+# Backups
+
+heroku pg:backup
